@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User cannot log in with correct credentials",
+    "customer": "Rahim Ahmed",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-01-02T10:15:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment failed",
+    "description": "Transaction failed during checkout",
+    "customer": "Karim Uddin",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-01-03T08:40:00Z"
+  },
+  {
+    "id": 3,
+    "title": "UI bug on dashboard",
+    "description": "Dashboard cards overlap on mobile view",
+    "customer": "Nusrat Jahan",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-01-04T14:20:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Password reset email not received",
+    "description": "Reset email is not delivered to Gmail",
+    "customer": "Hasan Ali",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-01-05T09:10:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Slow page load",
+    "description": "Website loads very slowly on first visit",
+    "customer": "Sadia Islam",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-01-06T11:55:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Order not showing",
+    "description": "Placed order does not appear in order history",
+    "customer": "Mehedi Hasan",
+    "priority": "High",
+    "status": "In Progress",
+    "createdAt": "2025-01-07T16:30:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Email notification issue",
+    "description": "Users are not receiving notifications",
+    "customer": "Anika Rahman",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-01-08T12:05:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Profile update error",
+    "description": "Error occurs when updating profile info",
+    "customer": "Tanvir Hossain",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-01-09T10:45:00Z"
+  },
+  {
+    "id": 9,
+    "title": "Image upload failed",
+    "description": "Product image upload fails intermittently",
+    "customer": "Farzana Akter",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdAt": "2025-01-10T15:00:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Incorrect invoice amount",
+    "description": "Invoice total does not match order total",
+    "customer": "Imran Khan",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-01-11T09:25:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Search not working",
+    "description": "Search returns no results for valid keywords",
+    "customer": "Shila Begum",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-01-12T13:50:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Logout button missing",
+    "description": "Logout option is missing from user menu",
+    "customer": "Arif Mahmud",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-01-13T17:15:00Z"
+  }
+]
